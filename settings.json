@@ -1,0 +1,11 @@
+{
+    "git.suggestSmartCommit": false,
+    "liveServer.settings.useLocalIp": true,
+    "liveServer.settings.donotShowInfoMsg": true,
+    "settingsSync.ignoredExtensions": [
+        "ritwickdey.liveserver"
+    ],
+    "files.autoSave": "afterDelay",
+    "liveServer.settings.host": "127.0.0.7",
+    "liveServer.settings.CustomBrowser": "chrome"
+}

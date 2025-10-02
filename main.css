@@ -1,0 +1,69 @@
+body{
+    font-family: "Roboto Mono", serif;
+}
+.navbar{
+    background-color: #303030;
+}
+#cabecalho .nav .nav-link.active{
+    background-color: #fff;
+    color: #303030;
+
+}
+.text-colored,
+h1,h2,h3{
+    color: #303030;
+}
+#cabecalho .nav .nav-link,
+.navbar-brand,
+.navbar-brand:hover,
+.nav-origem .nav-link.active:hover{
+    color: #fff;
+}
+.nav-origem button{
+    color: #303030;
+}
+.navbar-toggler{
+    background-color: #7b7979;
+}
+.section-title{
+    font-family: "Poppins", serif; 
+}
+#vans,
+#fale-conosco{
+    background-color: #7b7979;
+}
+.nav-origem .nav-link.active,
+#fale-conosco button{
+    background-color: #303030;
+    color: #fff;
+
+}
+#fale-conosco button:hover{
+    background-color: #303030;
+    color: #7b7979;
+    transition: 0.2s;
+}
+.nav-origem .nav-link:hover{
+    color: #7b7979;
+}
+.social-links li{
+    list-style: none;
+    display: inline;
+
+}
+.social-links li a {
+    text-decoration: none;
+}
+@media screen and (max-width: 767px) {
+    .carousel-item img{
+        height: 280px;
+    }
+    
+    
+}
+
+.scrollspy-example {
+    position: relative;
+    height: 600px;
+    overflow-y: auto;
+}
